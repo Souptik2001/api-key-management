@@ -1,0 +1,24 @@
+# --- Windows and Mac files
+[Tt]humbs.db
+.DS_Store
+
+# --- Root
+/*
+!.github
+!.tests
+!.wordpress-org
+!assets
+!inc
+!.distignore
+!.editorconfig
+!.gitattributes
+!.gitignore
+!api-key-management.php
+!composer.json
+!composer.lock
+!CONTRIBUTING.md
+!LICENSE
+!phpcs.xml
+!phpstan.neon
+!README.md
+!readme.txt

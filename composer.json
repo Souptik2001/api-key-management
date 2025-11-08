@@ -1,0 +1,42 @@
+{
+  "name": "souptik/api-key-management",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "Souptik\\APIKeyManagement\\": "./inc"
+    }
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "repositories":[
+    {
+      "type":"composer",
+      "url":"https://wpackagist.org"
+    }
+  ],
+  "scripts": {
+    "lint": "phpcs",
+    "static-analysis": "phpstan analyse -c phpstan.neon --memory-limit=512M"
+  },
+  "require-dev": {
+    "roots/wordpress": "6.8.2",
+    "composer/installers": "^v1.12.0",
+    "squizlabs/php_codesniffer": "*",
+    "phpstan/phpstan": "^2.1.17",
+    "wp-coding-standards/wpcs": "*"
+  },
+  "extra": {
+    "wordpress-install-dir": "wp"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true,
+      "composer/installers": true,
+      "roots/wordpress-core-installer": true,
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+parameters:
+	level: max
+	scanDirectories:
+		- wp
+	paths:
+		- inc
+		- api-key-management.php
